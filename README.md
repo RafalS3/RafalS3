@@ -9,12 +9,24 @@ Currently I'm expanding the capabilities of the autonomous system of Kalman Mars
   <table>
     <tr>
       <td align="center">
-        <img width="400" height="319" alt="Kalman LIO" src="https://raw.githubusercontent.com/RafalS3/RafalS3/main/images/kalman_lio2.gif" />
+        <img width="400" height="319" alt="Kalman LIO" src="images/kalman_lio.gif" />
       </td>
     </tr>
   </table>
 </div>
 
+<br/>
+
+### Research Experience
+
+🎓 AGH University of Krakow — B.Sc. Engineering Thesis
+2026 · Kraków, Poland
+
+Thesis: "Implementation of LiDAR-Inertial Odometry for Autonomous Navigation of the Kalman Planetary Rover" — design, integration, and field evaluation of a LiDAR-inertial state estimation pipeline for planetary rover autonomy.
+
+⚛️ **Paul Scherrer Institute (PSI)**, Department of Radiation and Metrology
+- 2025.7–2025.10 | Villigen, Switzerland
+- My research work [*"Enhancing neutron measurement techniques for heavy ion beam cancer therapy"*](https://badap.agh.edu.pl/publikacja/165077) (Krakow Conference on Computational Medicine 2025).
 <br/>
 
 <div align="center">
